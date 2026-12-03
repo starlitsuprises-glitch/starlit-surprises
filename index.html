@@ -270,6 +270,15 @@
         <h2 id="contact-title">Contact</h2>
         <p>Questions before you order? Email us and we will help.</p>
         <p><a href="mailto:Starlitsuprises@gmail.com">Starlitsuprises@gmail.com</a></p>
+        <nav class="social-links" aria-label="Social media">
+          <a class="social-link" data-social="facebook" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect class="icon-bg" width="24" height="24" rx="6"></rect>
+              <path class="icon-fg" d="M13.4 21v-8.2h2.76l.41-3.21h-3.17V7.55c0-.93.26-1.56 1.59-1.56h1.68V3.13A22.3 22.3 0 0 0 14.2 3c-2.44 0-4.12 1.49-4.12 4.23v2.36H7.33v3.21h2.75V21h3.32z"></path>
+            </svg>
+            <span>Facebook</span>
+          </a>
+        </nav>
         <p>To order, use the button on a pack and we will reply with how to pay and what we need for the personalisation.</p>
       </div>
     </section>
@@ -280,11 +289,24 @@
       <p class="fineprint">Some parts may vary slightly from the pictures.</p>
       <p>Tooth Fairy, birthday and Easter kits: age 3 and over, not suitable for children under 36 months, small parts and cord, adult supervision advised. New Baby, Mum and Dad packs are paper keepsakes for grown-ups, not toys.</p>
       <p>Starlit Surprises. UK only.</p>
+      <nav class="social-links" aria-label="Social media">
+        <a class="social-link" data-social="facebook" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <rect class="icon-bg" width="24" height="24" rx="6"></rect>
+            <path class="icon-fg" d="M13.4 21v-8.2h2.76l.41-3.21h-3.17V7.55c0-.93.26-1.56 1.59-1.56h1.68V3.13A22.3 22.3 0 0 0 14.2 3c-2.44 0-4.12 1.49-4.12 4.23v2.36H7.33v3.21h2.75V21h3.32z"></path>
+          </svg>
+          <span>Facebook</span>
+        </a>
+      </nav>
     </div>
   </footer>
 
   <script>
     const ORDER_EMAIL = "Starlitsuprises@gmail.com";
+    // One-line swap when the Page gets a vanity address such as facebook.com/starlitsurprisesuk.
+    const SOCIAL_LINKS = {
+      facebook: "https://www.facebook.com/profile.php?id=61597408281030"
+    };
     const PACK_NAMES = {
       basic: "Tooth Fairy Kit (Basic)",
       premium: "Tooth Fairy Kit (Premium)",
@@ -322,7 +344,20 @@
       applyBuyLinks();
     }
 
+    function applySocialLinks() {
+      document.querySelectorAll("[data-social]").forEach(function (el) {
+        var url = SOCIAL_LINKS[el.getAttribute("data-social")];
+        if (url) {
+          el.setAttribute("href", url);
+          el.removeAttribute("hidden");
+        } else {
+          el.setAttribute("hidden", "");
+        }
+      });
+    }
+
     applyToothTier();
+    applySocialLinks();
     document.querySelectorAll("input[name='tooth-kit']").forEach(function (input) {
       input.addEventListener("change", applyToothTier);
     });

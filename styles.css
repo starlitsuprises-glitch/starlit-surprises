@@ -756,6 +756,10 @@ a:hover {
   color: var(--gold);
 }
 
+.contact .social-links {
+  margin: 0.35rem auto 1.1rem;
+}
+
 /* Footer */
 
 .site-footer {
@@ -775,6 +779,59 @@ a:hover {
 .site-footer .fineprint {
   font-weight: 700;
   color: var(--cream);
+}
+
+.site-footer .social-links {
+  margin: 1rem auto 0;
+}
+
+/* Social links (footer and contact). Add a sibling .social-link for YouTube later. */
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.15rem;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--glow);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.social-link:hover,
+.social-link:focus-visible {
+  color: var(--gold);
+}
+
+.social-link svg {
+  display: block;
+  width: 1.15rem;
+  height: 1.15rem;
+  flex-shrink: 0;
+}
+
+.social-link .icon-bg {
+  fill: var(--gold);
+}
+
+.social-link .icon-fg {
+  fill: var(--navy);
+}
+
+.social-link:hover .icon-bg,
+.social-link:focus-visible .icon-bg {
+  fill: var(--plum);
+}
+
+.social-link:hover .icon-fg,
+.social-link:focus-visible .icon-fg {
+  fill: var(--glow);
 }
 
 /* Small helpers */
