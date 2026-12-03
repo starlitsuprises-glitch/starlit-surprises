@@ -1,0 +1,9 @@
+Fonts used in the designs and images (all from Google Fonts, SIL Open Font Licence 1.1,
+which allows commercial use, including on printed products and images you sell):
+- Fredoka (headings)         https://fonts.google.com/specimen/Fredoka
+- Nunito (small print)       https://fonts.google.com/specimen/Nunito
+- Caveat (handwritten letter) https://fonts.google.com/specimen/Caveat
+- Sacramento (signature)     https://fonts.google.com/specimen/Sacramento
+- Pacifico (not used in the final designs, kept as a spare)
+Licence text: https://openfontlicense.org/open-font-license-official-text/
+Do not sell the font files themselves. Using them to print letters and make pictures is fine.
