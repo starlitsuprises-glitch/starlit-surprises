@@ -31,7 +31,7 @@
       <a href="#top" aria-label="Starlit Surprises, back to top">
         <img class="logo-header" src="images/logo-header.svg" width="280" height="70" alt="Starlit Surprises">
       </a>
-      <nav class="header-nav" aria-label="Page">
+      <nav class="header-nav" aria-label="Main">
         <a href="#packs">Packs</a>
         <a href="#why">Why Starlit</a>
         <a href="#faq">FAQ</a>
@@ -40,7 +40,7 @@
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="hero" id="top">
       <div class="wrap">
         <img class="hero-logo" src="images/logo-primary.svg" width="400" height="318" alt="Starlit Surprises">
@@ -90,7 +90,7 @@
                   <span class="includes">What's inside: a personalised letter, three receipts, a felt pouch, two gold coins, stickers, sparkles and an organza bag.</span>
                 </p>
               </div>
-              <a class="btn" data-buy="basic" href="mailto:Starlitsuprises@gmail.com?subject=Order%3A%20Tooth%20Fairy%20Kit%20%28Basic%29">Order by email</a>
+              <a class="btn" data-buy="basic" aria-label="Order by email: Tooth Fairy Kit (Basic)" href="mailto:Starlitsuprises@gmail.com?subject=Order%3A%20Tooth%20Fairy%20Kit%20%28Basic%29">Order by email</a>
             </div>
           </article>
 
@@ -103,7 +103,7 @@
               <h3>Birthday Letter Kit</h3>
               <p class="price">£12.99</p>
               <p class="summary">Make a birthday morning feel a little bit magical. A personalised letter and birthday certificate from the Birthday Fairy or the Birthday Unicorn, plus a sparkle card and a small pouch.</p>
-              <a class="btn" data-buy="birthday" href="mailto:Starlitsuprises@gmail.com?subject=Order%3A%20Birthday%20Letter%20Kit">Order by email</a>
+              <a class="btn" data-buy="birthday" aria-label="Order by email: Birthday Letter Kit" href="mailto:Starlitsuprises@gmail.com?subject=Order%3A%20Birthday%20Letter%20Kit">Order by email</a>
             </div>
           </article>
 
@@ -116,7 +116,7 @@
               <h3>New Baby Welcome Kit</h3>
               <p class="price">£12.99</p>
               <p class="summary">Welcome a new baby with a little bit of magic. A paper-only keepsake of three personalised A6 cards in soft pink or soft blue: a letter from the Moon and Stars, a certificate and a Little Star card.</p>
-              <a class="btn" data-buy="newbaby" href="mailto:Starlitsuprises@gmail.com?subject=Order%3A%20New%20Baby%20Welcome%20Kit">Order by email</a>
+              <a class="btn" data-buy="newbaby" aria-label="Order by email: New Baby Welcome Kit" href="mailto:Starlitsuprises@gmail.com?subject=Order%3A%20New%20Baby%20Welcome%20Kit">Order by email</a>
             </div>
           </article>
 
@@ -129,7 +129,7 @@
               <h3>From Baby to Mum</h3>
               <p class="price">£12.99</p>
               <p class="summary">A letter from the baby, for a first Mother's Day or for a brand new mum. A personalised letter, "The Day You Became My Mum" certificate and keepsake card, in soft pink or soft blue.</p>
-              <a class="btn" data-buy="mum" href="mailto:Starlitsuprises@gmail.com?subject=Order%3A%20From%20Baby%20to%20Mum">Order by email</a>
+              <a class="btn" data-buy="mum" aria-label="Order by email: From Baby to Mum" href="mailto:Starlitsuprises@gmail.com?subject=Order%3A%20From%20Baby%20to%20Mum">Order by email</a>
             </div>
           </article>
 
@@ -142,10 +142,14 @@
               <h3>From Baby to Dad</h3>
               <p class="price">£12.99</p>
               <p class="summary">A letter from the baby, for a first Father's Day or for a brand new dad. A personalised letter, "The Day You Became My Dad" certificate and keepsake card, in soft pink or soft blue.</p>
-              <a class="btn" data-buy="dad" href="mailto:Starlitsuprises@gmail.com?subject=Order%3A%20From%20Baby%20to%20Dad">Order by email</a>
+              <a class="btn" data-buy="dad" aria-label="Order by email: From Baby to Dad" href="mailto:Starlitsuprises@gmail.com?subject=Order%3A%20From%20Baby%20to%20Dad">Order by email</a>
             </div>
           </article>
 
+        </div>
+        <div class="order-note">
+          <p><strong>Before you order:</strong> every pack is made to order with your child's name, so the 14-day online cancellation right does not apply to personalised items. If a pack is faulty or wrong, your rights under the Consumer Rights Act 2015 are not affected. See the <a href="terms.html">terms of sale</a> and <a href="refunds.html">refunds and returns</a>.</p>
+          <p><strong>Your privacy:</strong> when you email us we use your details only to make and post your order. Please give us only your child's first name and the details the pack needs. Please don't send a surname, date of birth, school or photos. See the <a href="privacy.html">privacy policy</a>.</p>
         </div>
       </div>
     </section>
@@ -227,7 +231,7 @@
           </details>
           <details>
             <summary>What do I need to tell you when I order?</summary>
-            <p>Your child's or baby's name, plus the tooth number (Tooth Fairy), age (birthday), nothing else (Easter), the time and weight (New Baby), or what they call Mum or Dad (Mother's Day and Father's Day packs), the date if you would like it on, and a short message if you would like one. Please check the spelling: we print exactly what you type.</p>
+            <p>Your child's or baby's first name, plus the tooth number (Tooth Fairy), age (birthday), nothing else (Easter), the time and weight (New Baby), or what they call Mum or Dad (Mother's Day and Father's Day packs), the date if you would like it on, and a short message if you would like one. We only need a first name and the details the pack uses, so please don't send a surname, date of birth, school or photos. Please check the spelling: we print exactly what you type.</p>
           </details>
           <details>
             <summary>Will I see my order before it is posted?</summary>
@@ -270,16 +274,16 @@
         <h2 id="contact-title">Contact</h2>
         <p>Questions before you order? Email us and we will help.</p>
         <p><a href="mailto:Starlitsuprises@gmail.com">Starlitsuprises@gmail.com</a></p>
-        <nav class="social-links" aria-label="Social media">
+        <nav class="social-links" aria-label="Find us on social media">
           <a class="social-link" data-social="facebook" target="_blank" rel="noopener">
             <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
               <rect class="icon-bg" width="24" height="24" rx="6"></rect>
               <path class="icon-fg" d="M13.4 21v-8.2h2.76l.41-3.21h-3.17V7.55c0-.93.26-1.56 1.59-1.56h1.68V3.13A22.3 22.3 0 0 0 14.2 3c-2.44 0-4.12 1.49-4.12 4.23v2.36H7.33v3.21h2.75V21h3.32z"></path>
             </svg>
-            <span>Facebook</span>
+            <span>Facebook<span class="visually-hidden"> (opens in a new tab)</span></span>
           </a>
         </nav>
-        <p>To order, use the button on a pack and we will reply with how to pay and what we need for the personalisation.</p>
+        <p>To order, use the button on a pack and we will reply with how to pay and what we need for the personalisation. Your email is used only to deal with your enquiry or order (<a href="privacy.html">privacy policy</a>).</p>
       </div>
     </section>
   </main>
@@ -288,6 +292,15 @@
     <div class="wrap">
       <p class="fineprint">Some parts may vary slightly from the pictures.</p>
       <p>Tooth Fairy, birthday and Easter kits: age 3 and over, not suitable for children under 36 months, small parts and cord, adult supervision advised. New Baby, Mum and Dad packs are paper keepsakes for grown-ups, not toys.</p>
+      <nav class="legal-links" aria-label="Legal and policies">
+        <ul>
+          <li><a href="privacy.html">Privacy policy</a></li>
+          <li><a href="terms.html">Terms of sale</a></li>
+          <li><a href="refunds.html">Refunds and returns</a></li>
+          <li><a href="cookies.html">Cookie policy</a></li>
+          <li><a href="accessibility.html">Accessibility statement</a></li>
+        </ul>
+      </nav>
       <p>Starlit Surprises. UK only.</p>
       <nav class="social-links" aria-label="Social media">
         <a class="social-link" data-social="facebook" target="_blank" rel="noopener">
@@ -295,7 +308,7 @@
             <rect class="icon-bg" width="24" height="24" rx="6"></rect>
             <path class="icon-fg" d="M13.4 21v-8.2h2.76l.41-3.21h-3.17V7.55c0-.93.26-1.56 1.59-1.56h1.68V3.13A22.3 22.3 0 0 0 14.2 3c-2.44 0-4.12 1.49-4.12 4.23v2.36H7.33v3.21h2.75V21h3.32z"></path>
           </svg>
-          <span>Facebook</span>
+          <span>Facebook<span class="visually-hidden"> (opens in a new tab)</span></span>
         </a>
       </nav>
     </div>
@@ -327,9 +340,11 @@
         var url = BUY_LINKS[key];
         if (url) {
           el.textContent = "Buy now";
+          el.setAttribute("aria-label", "Buy now: " + (PACK_NAMES[key] || key));
           el.setAttribute("href", url);
         } else {
           el.textContent = "Order by email";
+          el.setAttribute("aria-label", "Order by email: " + (PACK_NAMES[key] || key));
           el.setAttribute("href", orderMailto(key));
         }
       });

@@ -107,8 +107,16 @@ a:hover {
 }
 
 :focus-visible {
-  outline: 3px solid var(--gold);
+  outline: 3px solid var(--navy);
   outline-offset: 3px;
+}
+
+/* Gold ring on the dark sections (gold on navy is 7.96:1; on cream it would only be 1.7:1) */
+.site-header :focus-visible,
+.coming-soon :focus-visible,
+.contact :focus-visible,
+.site-footer :focus-visible {
+  outline-color: var(--gold);
 }
 
 .skip-link {
@@ -125,6 +133,13 @@ a:hover {
 
 .skip-link:focus {
   top: 1rem;
+  outline: 3px solid var(--navy);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px var(--gold);
+}
+
+main:focus {
+  outline: none;
 }
 
 .wrap {
@@ -517,6 +532,7 @@ a:hover {
 .kit-toggle input:focus-visible + label {
   outline: 3px solid var(--gold);
   outline-offset: -3px;
+  box-shadow: inset 0 0 0 3px var(--navy);
   z-index: 1;
 }
 
@@ -826,12 +842,12 @@ a:hover {
 
 .social-link:hover .icon-bg,
 .social-link:focus-visible .icon-bg {
-  fill: var(--plum);
+  fill: var(--glow);
 }
 
 .social-link:hover .icon-fg,
 .social-link:focus-visible .icon-fg {
-  fill: var(--glow);
+  fill: var(--navy);
 }
 
 /* Small helpers */
@@ -861,4 +877,146 @@ a:hover {
     height: 2.85rem;
     max-width: 14rem;
   }
+}
+
+/* Footer legal links */
+
+.legal-links ul {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem 1.25rem;
+}
+
+.legal-links a {
+  color: var(--cream);
+  display: inline-block;
+  padding: 0.35rem 0;
+  text-underline-offset: 0.2em;
+}
+
+.legal-links a:hover {
+  color: var(--glow);
+}
+
+.site-footer p a {
+  color: var(--glow);
+}
+
+/* Before-you-order notice */
+
+.order-note {
+  max-width: 44rem;
+  margin: 2.25rem auto 0;
+  padding: 1.1rem 1.4rem;
+  background: var(--white);
+  border: 2px solid var(--navy);
+  border-radius: 1rem;
+  font-size: 1rem;
+  color: var(--navy);
+}
+
+.order-note p {
+  margin: 0 0 0.6rem;
+}
+
+.order-note p:last-child {
+  margin-bottom: 0;
+}
+
+/* Legal pages */
+
+.legal {
+  padding: 2.5rem 0 3.5rem;
+}
+
+.legal h1 {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 5vw, 2.6rem);
+  line-height: 1.15;
+  margin: 0.25rem 0 0.4rem;
+  color: var(--navy);
+}
+
+.legal h2 {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  line-height: 1.25;
+  margin: 2rem 0 0.5rem;
+  color: var(--navy);
+}
+
+.legal .updated,
+.legal .back-link {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin: 0 0 0.4rem;
+}
+
+.legal .lead {
+  font-size: 1.2rem;
+  margin: 1rem 0 0;
+}
+
+.legal ul,
+.legal ol {
+  padding-left: 1.4rem;
+}
+
+.legal li {
+  margin-bottom: 0.45rem;
+}
+
+.legal .note {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.legal-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.legal-table th,
+.legal-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--line);
+}
+
+.legal-table th {
+  background: #fff3ea;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.35rem 1.25rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  padding: 1rem 1.25rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.details dt {
+  font-weight: 700;
+}
+
+.details dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+[hidden] {
+  display: none !important;
 }
