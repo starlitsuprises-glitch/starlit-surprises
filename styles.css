@@ -459,9 +459,35 @@ a:hover {
   flex: 1;
 }
 
-.pack .btn {
+.pack-buy {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.45rem;
   width: 100%;
   margin-top: auto;
+}
+
+.pack .btn {
+  width: 100%;
+}
+
+.etsy-link {
+  display: inline-block;
+  align-self: center;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.etsy-link:hover {
+  color: var(--navy);
+}
+
+.etsy-link[hidden] {
+  display: none;
 }
 
 /* Tooth Fairy Basic / Premium toggle */
