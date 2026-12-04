@@ -474,6 +474,13 @@ main:focus {
   flex: 1;
 }
 
+.pack-warning {
+  margin: 0.15rem 0 0.75rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: var(--navy);
+}
+
 .pack .btn {
   width: 100%;
   margin-top: auto;
