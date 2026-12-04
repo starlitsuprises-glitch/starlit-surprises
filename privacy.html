@@ -8,7 +8,10 @@
   <meta name="theme-color" content="#1B1745">
   <link rel="icon" href="images/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Starlit">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -30,7 +33,7 @@
       <div class="wrap wrap-narrow">
         <p class="back-link"><a href="index.html">Home</a></p>
         <h1>Privacy policy</h1>
-        <p class="updated">Last updated: 3 December 2026</p>
+        <p class="updated">Last updated: 4 December 2026</p>
 
         <p class="lead">This explains what we do with your information when you order from Starlit Surprises. We keep it to the minimum we need to make and post your order.</p>
 
@@ -46,7 +49,7 @@
         </ul>
         <p><strong>Please do not send us</strong> a child's surname, full date of birth, school, photos of the child or anything else the pack does not need. If a pack ever needs more than this, we will tell you why when you order. If you send extra details by mistake, we will delete them.</p>
         <p>The child's details are given to us by you, as the parent or carer. We use them only to make that child's pack. We never contact children, and this website is not aimed at children.</p>
-        <p>We do not run accounts, newsletters or marketing emails, and we do not use analytics or advertising trackers. See our <a href="cookies.html">cookie policy</a>.</p>
+        <p>We do not run accounts, newsletters or marketing emails, and we do not use analytics or advertising trackers. See our <a href="cookies.html">cookie policy</a>. The site can store its own pages and images on your device so it still works offline. These are not cookies and they do not include any personal data.</p>
 
         <h2>Why we use it, and our legal basis</h2>
         <table class="legal-table">
@@ -119,5 +122,8 @@
       <p>Starlit Surprises. UK only. Contact: <a href="mailto:Starlitsuprises@gmail.com">Starlitsuprises@gmail.com</a></p>
     </div>
   </footer>
+  <script>
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js");
+  </script>
 </body>
 </html>

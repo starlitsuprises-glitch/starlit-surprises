@@ -8,7 +8,10 @@
   <meta name="theme-color" content="#1B1745">
   <link rel="icon" href="images/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Starlit">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -30,7 +33,7 @@
       <div class="wrap wrap-narrow">
         <p class="back-link"><a href="index.html">Home</a></p>
         <h1>Cookie policy</h1>
-        <p class="updated">Last updated: 3 December 2026</p>
+        <p class="updated">Last updated: 4 December 2026</p>
 
         <p class="lead">Short version: this website does not use any cookies, and it does not track you.</p>
 
@@ -45,6 +48,7 @@
           <li><strong>Third-party embeds:</strong> none. There are no embedded videos, maps, social feeds or chat widgets.</li>
           <li><strong>Fonts and images:</strong> all fonts, images and code are served from this site itself. We do not load anything from Google Fonts or other outside servers.</li>
         </ul>
+        <p>The site can store its own pages and images on your device so it still works offline. These are not cookies and they do not include any personal data.</p>
         <p>Because we use no cookies and no trackers, UK law does not require a cookie consent banner, so we do not show one.</p>
 
         <h2>Links to other websites</h2>
@@ -75,5 +79,8 @@
       <p>Starlit Surprises. UK only. Contact: <a href="mailto:Starlitsuprises@gmail.com">Starlitsuprises@gmail.com</a></p>
     </div>
   </footer>
+  <script>
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js");
+  </script>
 </body>
 </html>
