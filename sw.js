@@ -1,4 +1,4 @@
-const CACHE = "starlit-v2";
+const CACHE = "starlit-v3";
 const PRECACHE = [
   "./",
   "index.html",
