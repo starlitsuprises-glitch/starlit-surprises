@@ -348,7 +348,7 @@
       mum: "From Baby to Mum",
       dad: "From Baby to Dad"
     };
-    const BUY_LINKS = { basic: "", premium: "", birthday: "", newbaby: "", mum: "", dad: "" };
+    const BUY_LINKS = { basic: "https://buy.stripe.com/cNi6oGerVe2SaFZ5tCfUQ04", premium: "https://buy.stripe.com/6oUaEW6Zt7Eu3dxbS0fUQ03", birthday: "https://buy.stripe.com/aFacN45Vp1g6bK32hqfUQ05", newbaby: "https://buy.stripe.com/3cI7sK0B5bUK01l3lufUQ02", mum: "https://buy.stripe.com/bJe3cu4Rl1g6aFZ5tCfUQ01", dad: "https://buy.stripe.com/aFa8wO6Zte2S8xR8FOfUQ00" };
     function orderMailto(key) {
       var subject = "Order: " + (PACK_NAMES[key] || key);
       return "mailto:" + ORDER_EMAIL + "?subject=" + encodeURIComponent(subject);
